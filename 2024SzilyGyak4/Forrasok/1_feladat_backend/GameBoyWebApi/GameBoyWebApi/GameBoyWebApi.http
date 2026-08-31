@@ -1,0 +1,6 @@
+@GameBoyWebApi_HostAddress = http://localhost:5296
+
+GET {{GameBoyWebApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

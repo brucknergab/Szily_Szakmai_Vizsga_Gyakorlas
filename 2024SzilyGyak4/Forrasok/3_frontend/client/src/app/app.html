@@ -1,0 +1,107 @@
+<body class="bg-orange-500 min-h-screen min-w-screen text-black flex flex-col">
+
+<header class="bg-orange-700 flex flex-col relative top-0 h-30 text-black">
+
+    <h1 class="font-bold text-3xl mx-auto my-5">Retró Játékok</h1>
+
+
+    <div id="desktop-menu" class="bg-orange-500 flex max-md:hidden">
+
+        <ul class="flex flex-row gap-2 ml-4 text-xl font-bold">
+            <li class="border border-black p-1 hover:bg-orange-500 bg-orange-500 " ><a href="#">Játékaink</a></li>
+            <li class="border border-black p-1 hover:bg-orange-500" ><a href="#rolunk">Rólunk</a></li>
+            <li class="border border-black p-1 hover:bg-orange-500" ><a href="#">Elérhetőségeink</a></li>
+        </ul>
+
+    </div>
+
+        <button id="mobile-button-menu" (click)="toggleMenu()" class="sm:hidden border-2 px-1
+        border-black font-bold max-w-max ml-5 my-auto" >
+            M
+        </button>
+
+        @if (isMenuOpen) {
+            <ul class="flex flex-col ml-4 text-xs font-bold border-black border-2 text-center">
+                <li class="border-2 border-black p-1 hover:bg-orange-400" ><a href="#">Játékaink</a></li>
+                <li class="border-2 border-black p-1 hover:bg-orange-400" ><a href="#">Rólunk</a></li>
+                <li class="border-2 border-black p-1 hover:bg-orange-400" ><a href="#">Elérhetőségeink</a></li>
+            </ul>
+        }
+</header>
+
+
+<main class="container flex flex-col min-w-screen" >
+
+
+  <section class="my-20 bg-amber-500 flex flex-row h-20 items-center" >
+
+    <button (click)="loadAllGames()" class="bg-amber-300 border-amber-400 rounded-2xl max-w-max max-h-max p-2 ml-10
+    hover:bg-amber-200 hover:cursor-pointer" >
+      Összes játék betöltése
+    </button>
+
+
+  <div>
+    <button (click)="loadGameById()" class="bg-amber-300 border-amber-400 rounded-2xl max-w-max max-h-max p-2 ml-10
+    hover:bg-amber-200 hover:cursor-pointer" >
+      Keresés Id alapján:
+    </button>
+    <input type="number" [(ngModel)]="searchId" placeholder="Írj ide egy ID-t" class="ml-2 bg-white" >
+  </div>
+
+    <div>
+    <button (click)="loadAllTypesofGames()" class="bg-amber-300 border-amber-400 rounded-2xl max-w-max max-h-max p-2 ml-10
+    hover:bg-amber-200 hover:cursor-pointer" >
+      Keresés Típus alapján:
+    </button>
+    <input type="text" [(ngModel)]="searchTipusId" placeholder="Írj ide egy Típust" class="ml-2 bg-white" >
+  </div>
+
+  </section>
+
+    <div class="m-10" >
+
+        <!-- Cards -->
+        <section class="grid sm:grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 ">
+
+
+          @for (game of games; track game.id) {
+
+            <div class="bg-white rounded-2xl shadow-md hover:shadow-xl overflow-hidden hover:cursor-pointer">
+                <img [src]="game.kep" alt="jatekkepe" class="w-full h-48 object-cover bg-gray-300">
+                <div class="p-6" >
+                    <span class="text-xs font-bold text-blue-600 uppercase tracking-wide">
+                        {{game.tipus_id}}
+                    </span>
+                    <h4 class="text-xl font-bold mt-2" >
+                        {{game.nev}}
+                    </h4>
+                    <p class="text-gray-600 mt-2 text-sm leading-relaxed">
+                    Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+                    
+                    </p>
+                </div>
+            </div>
+          }
+          @if (errormessage) {
+            <div class="error">{{ errormessage }}</div>
+          }
+        </section>
+
+    </div>
+
+
+
+</main>
+
+<footer>
+
+<section id="rolunk" class="p-10 bg-orange-200">
+        <h2 class="text-2xl font-bold">Rólunk</h2>
+        <p>Itt van egy kis leírás a retró játékokról...</p>
+    </section>
+
+
+</footer>
+
+</body>
