@@ -1,0 +1,6 @@
+@GameboyApi_HostAddress = http://localhost:5177
+
+GET {{GameboyApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
