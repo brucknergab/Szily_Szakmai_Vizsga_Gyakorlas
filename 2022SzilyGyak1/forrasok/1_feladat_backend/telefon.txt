@@ -1,0 +1,54 @@
+SET SQL_MODE = "NO_AUTO_VALUE_ON_ZERO";
+SET time_zone = "+00:00";
+
+--
+-- Adatbázis: `telefonkeszulekek`
+--
+
+-- --------------------------------------------------------
+
+--
+-- Tábla szerkezet ehhez a táblához `keszulekek`
+--
+
+CREATE TABLE `keszulekek` (
+  `id` int(11) NOT NULL,
+  `kep` varchar(100) NOT NULL,
+  `termek_tipus` varchar(100) NOT NULL,
+  `gyarto` int(11) NOT NULL,
+  `operacios_rendszer` varchar(100) NOT NULL,
+  `ar` int(11) NOT NULL
+) ENGINE=InnoDB DEFAULT CHARSET=utf8;
+
+--
+-- A tábla adatainak kiíratása `keszulekek`
+--
+
+INSERT INTO `keszulekek` (`id`, `kep`, `termek_tipus`, `gyarto`, `operacios_rendszer`, `ar`) VALUES
+(1, 'tel1.jpg', 'S20', Samsung, 'android', 250000),
+(2, 'tel2.jpg', 'S21', Samsung, 'android', 350000),
+(3, 'tel3.jpg', 'S10', Samsung, 'android', 115000),
+(4, 'tel4.jpg', '12', iPhone, 'ios', 250000),
+(5, 'tel5.jpg', 'S21', 55, 'android', 320000),
+(6, 'tel6.jpg', 'S10', Samsung, 'android', 115000),
+(7, 'tel7.jpg', '13', iPhone, 'ios', 180000);
+
+--
+-- Indexek a kiírt táblákhoz
+--
+
+--
+-- A tábla indexei `keszulekek`
+--
+ALTER TABLE `keszulekek`
+  ADD PRIMARY KEY (`id`);
+
+--
+-- A kiírt táblák AUTO_INCREMENT értéke
+--
+
+--
+-- AUTO_INCREMENT a táblához `keszulekek`
+--
+ALTER TABLE `keszulekek`
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=8;

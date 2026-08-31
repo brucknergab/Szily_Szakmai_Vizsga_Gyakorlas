@@ -1,0 +1,51 @@
+# =========================================================================
+#  TISZTA GITHUB FELTÖLTÉSHEZ SZÜKSÉGES .gitignore
+#  (Kiszűri a felesleges fordítási fájlokat, Visual Studio szemetet és node_modules-t)
+# =========================================================================
+
+# === Visual Studio / C# (.NET) ===
+.vs/
+[Bb]in/
+[Oo]bj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.userprefs
+*.dbmdl
+*.ideraw
+App_Data/jobs/
+appsettings.Development.json
+
+# === Node / React / Frontend ===
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+dist/
+build/
+.next/
+.nuxt/
+.cache/
+
+# === Operációs Rendszer / Egyéb szemetek ===
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+.directory
+*.lnk
+# NuGet csomagok kizárása minden almappában
+[Nn]u[Gg]et[Pp]acks/
+[Nn]uget_packs/
+packages/
+*.nupkg
+
+# Node modulok
+node_modules/

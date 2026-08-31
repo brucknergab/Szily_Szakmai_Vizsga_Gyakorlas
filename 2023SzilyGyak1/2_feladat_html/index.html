@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TabletBolt.hu</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-orange-400 min-h-screen text-black font-sans min-w-full">
+    <header class="bg-orange-500 h-36 min-w-full flex flex-col">
+
+        <h1 class="mx-auto font-medium text-3xl mt-7">Tablet Shop</h1>
+
+
+        <nav class="bg-orange-600 relative top-11 min-w-full sm:flex hidden ">
+            <ul class="flex flex-row ml-5">
+                <li class="text-xl font-medium bg-orange-400 px-2 py-1">Készülékek</li>
+                <li class="text-xl font-medium bg-orange-600 px-2 py-1">Rólunk</li>
+                <li class="text-xl font-medium bg-orange-600 px-2 py-1">Elérhetőségeink</li>
+            </ul>
+        </nav>
+
+        <button id="mobile-menu-btn" class="sm:hidden border-black border-2 px-2 py-1 font-bold text-3xl max-w-fit ml-4 mt-4 hover:bg-orange-400">
+            M
+        </button>
+    </header>
+                <nav id="mobile-menu" class="bg-orange-600 max-w-fit hidden sm:hidden z-50 p-2 absolute left-4">
+            <ul class="flex flex-col gap-3">
+                <li class="text-xl font-medium bg-orange-600">Készülékek</li>
+                <li class="text-xl font-medium bg-orange-600">Rólunk</li>
+                <li class="text-xl font-medium bg-orange-600">Elérhetőségeink</li>
+            </ul>
+        </nav>
+
+<main class="min-w-full container">
+
+    <!-- Cards -->
+    <section class="grid sm:grid-cols-1 md:grid-cols-2 lg:grid-cols-4 mx-10 my-10 gap-10">
+
+        <!-- Card 1 -->
+        <div class="max-w-fit bg-white ">
+            <img src="tablet1.jpg" alt="tablet1">
+            <div class="p-6 bg-orange-600 ">
+                <span class="text-3xl" >Leírás:</span>
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+            </div>
+        </div>
+
+                <!-- Card 1 -->
+        <div class="max-w-fit bg-white">
+            <img src="tablet2.jpg" alt="tablet1">
+            <div class="p-6 bg-orange-600 ">
+                <span class="text-3xl" >Leírás:</span>
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+            </div>
+        </div>
+
+                <!-- Card 1 -->
+        <div class="max-w-fit bg-white">
+            <img src="tablet3.jpg" alt="tablet1">
+            <div class="p-6 bg-orange-600 ">
+                <span class="text-3xl" >Leírás:</span>
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+            </div>
+        </div>
+
+                        <!-- Card 1 -->
+        <div class="max-w-fit bg-white">
+            <img src="tablet4.jpg" alt="tablet1">
+            <div class="p-6 bg-orange-600 ">
+                <span class="text-3xl" >Leírás:</span>
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+            </div>
+        </div>  
+                        <!-- Card 1 -->
+        <div class="max-w-fit bg-white">
+            <img src="tablet5.jpg" alt="tablet1">
+            <div class="p-6 bg-orange-600 ">
+                <span class="text-3xl">Leírás:</span>
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+            </div>
+        </div>  
+
+
+    </section>
+
+
+
+
+
+</main>
+
+
+    <script>
+        const btn = document.getElementById('mobile-menu-btn');
+        const menu = document.getElementById('mobile-menu');
+        btn.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+            menu.classList.toggle('flex');
+        });
+    </script>
+
+</body>
+</html>

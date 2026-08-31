@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="hu">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Retró Játékok</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-orange-400 text-gray-600 flex flex-col min-h-screen">
+
+    <!-- Header & Navigation -->
+    <header class="bg-orange-500 z-50 text-black shadow-lg sticky top-0">
+        <!-- Top Bar -->
+        <div class="relative py-4 flex justify-center items-center h-20">
+            <!-- Mobile Menu Button -->
+            <button id="mobile-menu-btn"
+                class="absolute left-4 sm:hidden border border-black w-8 h-8 flex items-center justify-center font-bold">
+                M
+            </button>
+
+            <!-- Logo / Title -->
+            <h1 class="text-3xl sm:text-4xl font-bold tracking-wider">Gameboy Retro</h1>
+        </div>
+
+        <!-- Desktop Navigation -->
+        <nav class="hidden sm:block bg-[#cc3300]">
+            <ul class="flex">
+                <li class="bg-orange-200 px-4 py-2 font-medium"><a href="#">Játékok lisája</a></li>
+                <li class="px-4 py-2 font-medium hover:bg-orange-200/50 transition"><a href="#">Rólunk</a></li>
+                <li class="px-4 py-2 font-medium hover:bg-orange-200/50 transition"><a href="#">Elérhetőségeink</a></li>
+            </ul>
+        </nav>
+
+        <!-- Mobile Dropdown Menu -->
+        <nav id="mobile-menu"
+            class="hidden sm:hidden absolute left-4 top-[70px] bg-[#cc3300] flex-col shadow-lg z-50 w-48 border border-black/10">
+            <ul class="flex flex-col text-black text-sm">
+                <li class="px-4 py-3 font-medium hover:bg-orange-200/50 transition"><a href="#">Játékok listája</a></li>
+                <li class="px-4 py-3 font-medium hover:bg-orange-200/50 transition"><a href="#">Rólunk</a></li>
+                <li class="px-4 py-3 font-medium hover:bg-orange-200/50 transition"><a href="#">Elérhetőségeink</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Main -->
+    <main class="container mx-auto px-4 py-12">
+        <section id="games" class="mb-16 text-center">
+            <h1 class="text-3xl font-bold inline-block mb-8 pb-2">Játékok</h1>
+
+
+            <!-- Cards -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Card 1 -->
+                <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl transition duration-300">
+                    <img src="Forrasok/kep1.jpg" alt="kep1" class="w-full h-48 object-cover bg-gray-300">
+                    <div class="p-6">
+                        <span class="text-xs font-bold text-blue-600 uppercase tracking-wide">
+                            Sport
+                        </span>
+                        <h4 class="text-xl font-bold mt-2">
+                            Summer Games
+                        </h4>
+                        <p class="text-gray-600 mt-2 text-sm leading-relaxed">
+                            Éld át a nyári olimpia izgalmait ezzel a klasszikus sportjátékkal! Versenyezz különböző
+                            számokban, mint a futás vagy a gátfutás, és döntsd meg a világrekordokat a stadionban.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl transition duration-300">
+                    <img src="Forrasok/kep2.jpg" alt="kep2" class="w-full h-48 object-cover bg-gray-300">
+                    <div class="p-6">
+                        <span class="text-xs font-bold text-blue-600 uppercase tracking-wide">
+                            Sport
+                        </span>
+                        <h4 class="text-xl font-bold mt-2">
+                            California Games
+                        </h4>
+                        <p class="text-gray-600 mt-2 text-sm leading-relaxed">
+                            Irány a napfényes Kalifornia! Mutasd be a legjobb trükkjeidet a gördeszkás félcsőben,
+                            szörfözz a hatalmas hullámokon, vagy próbáld ki a BMX-et ebben az extrém sportjátékban.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl transition duration-300">
+                    <img src="Forrasok/kep3.jpg" alt="kep3" class="w-full h-48 object-cover bg-gray-300">
+                    <div class="p-6">
+                        <span class="text-xs font-bold text-blue-600 uppercase tracking-wide">
+                            Akció
+                        </span>
+                        <h4 class="text-xl font-bold mt-2">
+                            Commando
+                        </h4>
+                        <p class="text-gray-600 mt-2 text-sm leading-relaxed">
+                            Bújj Super Joe bőrébe és szállj szembe egy egész hadsereggel! Ebben az ikonikus,
+                            felülnézetes lövöldözős játékban csak a gyors reflexeidre és a fegyveredre támaszkodhatsz a
+                            túléléshez.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl transition duration-300">
+                    <img src="Forrasok/kep4.jpg" alt="kep4" class="w-full h-48 object-cover bg-gray-300">
+                    <div class="p-6">
+                        <span class="text-xs font-bold text-blue-600 uppercase tracking-wide">
+                            Sport
+                        </span>
+                        <h4 class="text-xl font-bold mt-2">
+                            Winter Games
+                        </h4>
+                        <p class="text-gray-600 mt-2 text-sm leading-relaxed">
+                            Hódítsd meg a hófödte csúcsokat a téli olimpián! Bizonyítsd rátermettségedet síugrásban,
+                            műkorcsolyában és számos más fagyos, de annál izgalmasabb versenyszámban a jégen.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Card 5 -->
+                <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl transition duration-300">
+                    <img src="Forrasok/kep5.jpg" alt="kep5" class="w-full h-48 object-cover bg-gray-300">
+                    <div class="p-6">
+                        <span class="text-xs font-bold text-blue-600 uppercase tracking-wide">
+                            Akció
+                        </span>
+                        <h4 class="text-xl font-bold mt-2">
+                            Pac-Man
+                        </h4>
+                        <p class="text-gray-600 mt-2 text-sm leading-relaxed">
+                            Egy igazi klasszikus a nyolcvanas évekből, amely garantáltan visszahozza a régi szép idők
+                            emlékeit. Tedd próbára az ügyességedet és érj el minél magasabb pontszámot ebben a
+                            remekműben!
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <script>
+        const btn = document.getElementById('mobile-menu-btn');
+        const menu = document.getElementById('mobile-menu');
+        btn.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+            menu.classList.toggle('flex');
+        });
+    </script>
+</body>
+
+</html>

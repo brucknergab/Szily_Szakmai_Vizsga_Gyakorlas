@@ -1,0 +1,70 @@
+﻿<Window x:Class="ultrabalaton_wpf.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:ultrabalaton_wpf"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="400" Width="500">
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="250"/>
+            <ColumnDefinition Width="250"/>
+        </Grid.ColumnDefinitions>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="200"/>
+            <RowDefinition Height="200"/>
+        </Grid.RowDefinitions>
+
+        <StackPanel Grid.Column="0" Grid.Row="0" Grid.RowSpan="2" Margin="20" >
+
+            <Label Content="Futók:" FontWeight="Bold" FontSize="16"/>
+
+            <ListBox Height="300"
+                     ItemsSource="{Binding FutokLista}"
+                     DisplayMemberPath="Nev"
+                     
+                     />
+
+        </StackPanel>
+
+        <StackPanel Grid.Column="1" Grid.Row="0" Margin="10,50,10,170" Grid.RowSpan="2" >
+            <Label Content="Futó Adatai:" FontSize="14" FontWeight="DemiBold" Width="100"/>
+            <StackPanel>
+
+                <StackPanel Orientation="Horizontal">
+                    <TextBlock Text="Neve:" />
+                    <TextBlock x:Name="kivalasztottFuto_neve_textblock"
+                               Margin="10, 0, 0, 0"
+                        Text="{Binding KivalasztottFuto.Nev, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"/>
+                </StackPanel>
+
+                <StackPanel Orientation="Horizontal">
+                    <TextBlock Text="Ideje:" />
+                    <TextBlock x:Name="kivalasztottFuto_ideje_textblock"
+                               Margin="10, 0, 0, 0"
+                        Text="{Binding KivalasztottFuto.Ido, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"/>
+                </StackPanel>
+
+            </StackPanel>
+
+        </StackPanel>
+
+
+        <StackPanel Grid.Column="1" Grid.Row="1">
+
+            <Button Content="Leggyorsabb futó adatai" MaxWidth="160" MinHeight="50" FontWeight="Bold" Click="LeggyorsabbFuto_Katt"/>
+
+            <StackPanel>
+
+                <TextBlock x:Name="legjobbfuto_neve" Margin="10" TextAlignment="Center" FontWeight="Medium" />
+                <TextBlock x:Name="legjobbfuto_ideje" Margin="10" TextAlignment="Center" FontWeight="Medium" />
+
+
+            </StackPanel>
+
+
+        </StackPanel>
+        
+    </Grid>
+</Window>
